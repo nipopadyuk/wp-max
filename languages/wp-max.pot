@@ -1,0 +1,35 @@
+# Copyright (C) 2024 WP MAX
+# This file is distributed under the same license as the WP MAX plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP MAX 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: wp-max.php
+msgid "WP MAX"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Настройки"
+msgstr ""
+
+#: admin/views/subscribers.php
+msgid "Подписчики"
+msgstr ""
+
+#: admin/views/logs.php
+msgid "Журналы"
+msgstr ""
+
+#: admin/views/test.php
+msgid "Тестирование"
+msgstr ""
+

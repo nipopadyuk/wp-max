@@ -1,0 +1,26 @@
+{
+  "name": "wp-max-bot",
+  "version": "1.0.0",
+  "description": "Node.js сервис для MAX бота (long polling)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "max",
+    "bot",
+    "wordpress",
+    "messenger"
+  ],
+  "author": "",
+  "license": "GPL-2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
+

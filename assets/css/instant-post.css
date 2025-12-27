@@ -1,0 +1,14 @@
+.wp-max-instant-sent {
+    color: #46b450;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.wp-max-instant-disabled {
+    color: #999;
+}
+
+.wp-max-instant-send {
+    margin: 0;
+}
+
