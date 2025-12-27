@@ -1,6 +1,7 @@
 # WordPress
 .DS_Store
 Thumbs.db
+wp-max.zip
 
 # IDE
 .idea/
